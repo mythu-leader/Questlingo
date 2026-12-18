@@ -1,10 +1,10 @@
 {
-  "theme": "default",
-  "primary": "#0984e3",
-  "bg": "#f0f3f4",
-  "heroStart": "#6c5ce7",
-  "heroEnd": "#0984e3",
-  "heroTitle": "Học Tiếng Anh Qua Thử Thách Cực Vui",
-  "heroSubtitle": "Khám phá kho trò chơi sinh động, chinh phục lộ trình sao thưởng, lưu từ vựng vào sổ tay và học mỗi ngày!",
-  "footerText": "© 2026 QuestLingo - Nhóm 2 CNTT_CS_02. Học mà chơi - Chơi mà học!"
+  "theme": "dark",
+  "primary": "#f59e0b",
+  "bg": "#0f172a",
+  "heroStart": "#ea580c",
+  "heroEnd": "#7c2d12",
+  "heroTitle": "QuestLingo - Bản Test Giao Diện Mới",
+  "heroSubtitle": "Đồng bộ trực tiếp từ assets/config/theme.json cho toàn bộ người chơi!",
+  "footerText": "© 2026 QuestLingo - Theme Test"
 }
