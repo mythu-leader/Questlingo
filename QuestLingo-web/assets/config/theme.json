@@ -1,1 +1,10 @@
-
+{
+  "theme": "default",
+  "primary": "#0984e3",
+  "bg": "#f0f3f4",
+  "heroStart": "#6c5ce7",
+  "heroEnd": "#0984e3",
+  "heroTitle": "Học Tiếng Anh Qua Thử Thách Cực Vui",
+  "heroSubtitle": "Khám phá kho trò chơi sinh động, chinh phục lộ trình sao thưởng, lưu từ vựng vào sổ tay và học mỗi ngày!",
+  "footerText": "© 2026 QuestLingo - Nhóm 2 CNTT_CS_02. Học mà chơi - Chơi mà học!"
+}
