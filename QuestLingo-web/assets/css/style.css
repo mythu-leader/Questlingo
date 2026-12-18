@@ -1517,3 +1517,70 @@ body.trap-fullscreen #trap-canvas {
     font-size: 13px;
     color: #2d3436;
 }
+/* Theme động đồng bộ từ assets/config/theme.json */
+:root {
+  --ql-primary: #0984e3;
+  --ql-bg: #f0f3f4;
+  --ql-hero-start: #6c5ce7;
+  --ql-hero-end: #0984e3;
+}
+
+body {
+  background-color: var(--ql-bg);
+}
+
+.hero {
+  background: linear-gradient(135deg, var(--ql-hero-start), var(--ql-hero-end));
+}
+
+.logo,
+.navbar nav a:hover,
+.navbar nav a.active,
+.highlight-card i,
+.roadmap-tag,
+.notebook-word,
+.theory-item strong {
+  color: var(--ql-primary);
+}
+
+.navbar nav a.active,
+.navbar nav a:hover {
+  border-bottom-color: var(--ql-primary);
+}
+
+.play-card-btn,
+.primary-btn,
+.filter-btn.active {
+  background: var(--ql-primary);
+  border-color: var(--ql-primary);
+}
+
+/* Chế độ tối (khi "theme": "dark" trong theme.json) */
+[data-theme="dark"] {
+  --ql-bg: #0f172a;
+}
+[data-theme="dark"] body {
+  color: #f1f5f9;
+}
+[data-theme="dark"] .navbar,
+[data-theme="dark"] .highlight-card,
+[data-theme="dark"] .roadmap-progress-card,
+[data-theme="dark"] .game-card,
+[data-theme="dark"] .game-container,
+[data-theme="dark"] .notebook-container,
+[data-theme="dark"] .leaderboard-container,
+[data-theme="dark"] .modal-content {
+  background: #1e293b;
+  color: #f1f5f9;
+}
+[data-theme="dark"] .highlight-card h3,
+[data-theme="dark"] .game-card h3,
+[data-theme="dark"] .game-hub-section h2,
+[data-theme="dark"] #question-text {
+  color: #f8fafc;
+}
+[data-theme="dark"] .highlight-card p,
+[data-theme="dark"] .game-card p,
+[data-theme="dark"] .navbar nav a {
+  color: #cbd5e1;
+}
